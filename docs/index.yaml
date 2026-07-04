@@ -2,8 +2,31 @@ apiVersion: v1
 entries:
   msa-platform:
   - apiVersion: v2
+    appVersion: 1.0.1
+    created: "2026-07-04T22:27:42.666675415+09:00"
+    dependencies:
+    - condition: index-app.enabled
+      name: index-app
+      repository: file://charts/index
+      version: 0.1.1
+    - condition: market-app.enabled
+      name: market-app
+      repository: file://charts/market
+      version: 0.1.2
+    - condition: post-app.enabled
+      name: post-app
+      repository: file://charts/post
+      version: 0.1.2
+    description: index + market + post
+    digest: 3ead1dc865f7f45052bfe3c3d11d950752ace6ac3be77a9538371e47485748dc
+    name: msa-platform
+    type: application
+    urls:
+    - https://oli999.github.io/helm-microservice/msa-platform-0.1.2.tgz
+    version: 0.1.2
+  - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-07-02T11:26:22.66195341+09:00"
+    created: "2026-07-04T22:27:42.665377192+09:00"
     dependencies:
     - condition: index-app.enabled
       name: index-app
@@ -22,6 +45,6 @@ entries:
     name: msa-platform
     type: application
     urls:
-    - https://wodurl.github.io/helm-microservice/msa-platform-0.1.1.tgz
+    - https://oli999.github.io/helm-microservice/msa-platform-0.1.1.tgz
     version: 0.1.1
-generated: "2026-07-02T11:26:22.661284556+09:00"
+generated: "2026-07-04T22:27:42.664872374+09:00"
